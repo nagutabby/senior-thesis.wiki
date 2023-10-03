@@ -131,7 +131,7 @@
         <a href="https://github.com/nagutabby/research-documents/wiki/Not-So-Fast:-Analyzing-the-Performance-of-WebAssembly-vs.-Native-Code"> Not So Fast: Analyzing the Performance of WebAssembly vs. Native Code</a>
       </li>
       <li>
-        <a href="https://github.com/nagutabby/research-documents/wiki/Bringing-the-Web-up-to-Speed-with-WebAssembly">Bringing the Web up to Speed with WebAssembly</a>
+        <a href="https://github.com/nagutabby/senior-thesis/wiki/Bringing-the-Web-up-to-Speed-with-WebAssembly">Bringing the Web up to Speed with WebAssembly</a>
       </li>
       <li>
         <a href="https://github.com/nagutabby/research-documents/wiki/OpenCV.js:-computer-vision-processing-for-the-open-web-platform">OpenCV.js: computer vision processing for the open web platform</a>
