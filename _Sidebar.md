@@ -3,7 +3,7 @@
     <a href="https://github.com/nagutabby/senior-thesis/wiki">Home</a>
   </li>
   <li>
-    <a href="https://github.com/nagutabby/research-documents/wiki/%E3%83%A1%E3%83%A2%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88">メモのテンプレート</a>
+    <a href="https://github.com/nagutabby/senior-thesis/wiki/%E3%83%A1%E3%83%A2%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88">メモのテンプレート</a>
   </li>
   <li>
     <a href="https://github.com/nagutabby/research-documents/wiki/%E8%AA%AD%E3%82%93%E3%81%A0%E8%AB%96%E6%96%87%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88">読んだ論文のテンプレート</a>
