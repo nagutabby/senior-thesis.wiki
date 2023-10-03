@@ -1,6 +1,6 @@
 <ul>
   <li>
-    <a href="https://github.com/nagutabby/research-documents/wiki">Home</a>
+    <a href="https://github.com/nagutabby/senior-thesis/wiki">Home</a>
   </li>
   <li>
     <a href="https://github.com/nagutabby/research-documents/wiki/%E3%83%A1%E3%83%A2%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88">メモのテンプレート</a>
