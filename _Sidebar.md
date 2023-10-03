@@ -134,7 +134,7 @@
         <a href="https://github.com/nagutabby/senior-thesis/wiki/Bringing-the-Web-up-to-Speed-with-WebAssembly">Bringing the Web up to Speed with WebAssembly</a>
       </li>
       <li>
-        <a href="https://github.com/nagutabby/research-documents/wiki/OpenCV.js:-computer-vision-processing-for-the-open-web-platform">OpenCV.js: computer vision processing for the open web platform</a>
+        <a href="https://github.com/nagutabby/senior-thesis/wiki/OpenCV.js:-computer-vision-processing-for-the-open-web-platform">OpenCV.js: computer vision processing for the open web platform</a>
       </li>
       <li>
         <a href="https://github.com/nagutabby/research-documents/wiki/Impact-of-Progressive-Web-Apps-on-Web-App-Development">Impact of Progressive Web Apps on Web App Development</a>
