@@ -99,9 +99,7 @@
       </details>
     </ul>
   </details>
-  <li>
-    <a href="https://github.com/nagutabby/research-documents/wiki/%E7%94%A8%E8%AA%9E">用語</a>
-  </li>
+  <li>用語</li>
   <details close>
     <summary>一覧</summary>
     <ul>
