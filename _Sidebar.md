@@ -140,7 +140,7 @@
         <a href="https://github.com/nagutabby/senior-thesis/wiki/Impact-of-Progressive-Web-Apps-on-Web-App-Development">Impact of Progressive Web Apps on Web App Development</a>
       </li>
       <li>
-        <a href="https://github.com/nagutabby/research-documents/wiki/Progressive-Web-Apps:-the-Definite-Approach-to-Cross%E2%80%90Platform-Development%3F">Progressive Web Apps: the Definite Approach to Cross-Platform Development?</a>
+        <a href="https://github.com/nagutabby/senior-thesis/wiki/Progressive-Web-Apps:-the-Definite-Approach-to-Cross%E2%80%90Platform-Development%3F">Progressive Web Apps: the Definite Approach to Cross-Platform Development?</a>
       </li>
       <li>
         <a href="https://github.com/nagutabby/research-documents/wiki/Progressive-Web-Apps-for-the-Unified-Development-of-Mobile-Applications">Progressive Web Apps for the Unified Development of Mobile Applications</a>
