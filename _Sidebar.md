@@ -111,9 +111,7 @@
       </li>
     </ul>
   </details>
-  <li>
-    <a href="https://github.com/nagutabby/research-documents/wiki/%E8%B3%87%E6%96%99">資料</a>
-  </li>
+  <li>資料</li>
   <li>
     <a href="https://github.com/nagutabby/research-documents/wiki/%E8%AA%AD%E3%82%93%E3%81%A0%E8%AB%96%E6%96%87">読んだ論文</a>
   </li>
