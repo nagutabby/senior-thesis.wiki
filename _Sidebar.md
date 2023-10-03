@@ -111,7 +111,7 @@
         <a href="https://github.com/nagutabby/senior-thesis/wiki/Data-Execution-Prevention">Data Execution Prevention</a>
       </li>
       <li>
-        <a href="https://github.com/nagutabby/research-documents/wiki/Stack-Smashing-Protection">Stack Smashing Protection</a>
+        <a href="https://github.com/nagutabby/senior-thesis/wiki/Stack-Smashing-Protection">Stack Smashing Protection</a>
       </li>
     </ul>
   </details>
