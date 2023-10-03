@@ -128,7 +128,7 @@
         <a href="https://github.com/nagutabby/senior-thesis/wiki/Everything-Old-is-New-Again:-Binary-Security-of-WebAssembly">Everything Old is New Again: Binary Security of WebAssembly</a>
       </li>
       <li>
-        <a href="https://github.com/nagutabby/research-documents/wiki/Not-So-Fast:-Analyzing-the-Performance-of-WebAssembly-vs.-Native-Code"> Not So Fast: Analyzing the Performance of WebAssembly vs. Native Code</a>
+        <a href="https://github.com/nagutabby/senior-thesis/wiki/Not-So-Fast:-Analyzing-the-Performance-of-WebAssembly-vs.-Native-Code"> Not So Fast: Analyzing the Performance of WebAssembly vs. Native Code</a>
       </li>
       <li>
         <a href="https://github.com/nagutabby/senior-thesis/wiki/Bringing-the-Web-up-to-Speed-with-WebAssembly">Bringing the Web up to Speed with WebAssembly</a>
