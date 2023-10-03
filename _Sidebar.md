@@ -125,7 +125,7 @@
     <summary>一覧</summary>
     <ul>
       <li>
-        <a href="https://github.com/nagutabby/research-documents/wiki/Everything-Old-is-New-Again:-Binary-Security-of-WebAssembly">Everything Old is New Again: Binary Security of WebAssembly</a>
+        <a href="https://github.com/nagutabby/senior-thesis/wiki/Everything-Old-is-New-Again:-Binary-Security-of-WebAssembly">Everything Old is New Again: Binary Security of WebAssembly</a>
       </li>
       <li>
         <a href="https://github.com/nagutabby/research-documents/wiki/Not-So-Fast:-Analyzing-the-Performance-of-WebAssembly-vs.-Native-Code"> Not So Fast: Analyzing the Performance of WebAssembly vs. Native Code</a>
