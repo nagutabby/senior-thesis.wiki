@@ -137,7 +137,7 @@
         <a href="https://github.com/nagutabby/senior-thesis/wiki/OpenCV.js:-computer-vision-processing-for-the-open-web-platform">OpenCV.js: computer vision processing for the open web platform</a>
       </li>
       <li>
-        <a href="https://github.com/nagutabby/research-documents/wiki/Impact-of-Progressive-Web-Apps-on-Web-App-Development">Impact of Progressive Web Apps on Web App Development</a>
+        <a href="https://github.com/nagutabby/senior-thesis/wiki/Impact-of-Progressive-Web-Apps-on-Web-App-Development">Impact of Progressive Web Apps on Web App Development</a>
       </li>
       <li>
         <a href="https://github.com/nagutabby/research-documents/wiki/Progressive-Web-Apps:-the-Definite-Approach-to-Cross%E2%80%90Platform-Development%3F">Progressive Web Apps: the Definite Approach to Cross-Platform Development?</a>
