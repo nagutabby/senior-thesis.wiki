@@ -83,11 +83,6 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## CSSOM(CSS Object Model)
-- JavaScriptを使用してCSSを操作するためのAPIの集合
-### Webブラウザの対応状況
-- Chrome: 不明
-- Firefox: 不明
 ## Canvas API
 - JavaScriptとHTMLのcanvas要素によってグラフィックを描く
 ### Webブラウザの対応状況
@@ -134,11 +129,6 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ✅
-## Document Object Model
-- Webページを表すHTMLのような文書の構造をメモリ内に表現することで、Webページとプログラミング言語を接続
-### Webブラウザの対応状況
-- Chrome: 不明
-- Firefox: 不明
 ## Device orientation events
 - 端末の向きや動きを検出できるようにする
 ### Webブラウザの対応状況
