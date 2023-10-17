@@ -2,9 +2,6 @@
 ## Chrome
 - Chromiumベース
 - HTMLレンダリングエンジンとしてBlinkを使用
-## Edge
-- Chromiumベース
-- HTMLレンダリングエンジンとしてBlinkを使用
 ## Safari
 - HTMLレンダリングエンジンとしてWebKitを使用
 ## Firefox
