@@ -1,3 +1,15 @@
+# Chrome, Edge, Safari, Firefoxの特徴
+## Chrome
+- Chromiumベース
+- HTMLレンダリングエンジンとしてBlinkを使用
+## Edge
+- Chromiumベース
+- HTMLレンダリングエンジンとしてBlinkを使用
+## Safari
+- HTMLレンダリングエンジンとしてWebKitを使用
+## Firefox
+- HTMLレンダリングエンジンとしてGeckoを使用
+
 # Web APIの調査
 参考: https://developer.mozilla.org/ja/docs/Web/API
 ## Audio Output Devices API
