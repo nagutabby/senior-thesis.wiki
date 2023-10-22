@@ -58,7 +58,10 @@
 - 3Dや2Dグラフィックスを操作するためのインターフェイスを提供
 ### HTML DOM API
 - DOMを介してHTML要素にアクセスしたり、HTMLを制御したりする
-
+### HTML Drag and Drop API
+- Webブラウザでドラッグ & ドロップ機能を使用する
+### History API
+- Webブラウザのセッション履歴にアクセス
 
 
 ## Backgroud Fetch API
@@ -132,21 +135,11 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## HTML Drag and Drop API
-- Webブラウザでドラッグ & ドロップ機能を使用する
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## HTML Sanitizer API
 - 信頼できないHTML文字列、Documentオブジェクト、DocumentFragmentオブジェクトを安全にドキュメントのDOMに挿入するためのサニタイズ処理を行う
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## History API
-- Webブラウザのセッション履歴にアクセス
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Idle Detection API
 - アクティブ、アイドル、ロックなどのユーザーのアイドル状態を検出したり、その状態が変化したときに通知したりする
 ### Webブラウザの対応状況
