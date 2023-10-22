@@ -90,7 +90,12 @@
 ポインティング機器に対して発生するDOMイベントのモデルを作成
 ### Pointer Lock API
 - マウスの変化量に基づいた入力方法を提供
-
+### Push API
+- Webアプリがサーバーからメッセージ(プッシュ通知)を受信できるようにする
+- Service workerが動作している必要がある
+### Resize Observer API
+- 要素のサイズ変化を監視
+- 要素のサイズが変化するたびにオブザーバーに報告できる
 
 
 ## Backgroud Fetch API
@@ -239,23 +244,11 @@ Webブラウザのナビゲーションアクションを開始したり、中�
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Push API
-- Webアプリがサーバーからメッセージ(プッシュ通知)を受信できるようにする
-- Service workerが動作している必要がある
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Reporting API
 - Webブラウザの一連のイベントをデータとして取得
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Resize Observer API
-- 要素のサイズ変化を監視
-- 要素のサイズが変化するたびにオブザーバーに報告できる
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Screen Capture API
 ユーザーが画面やウィンドウを選択して、それをメディアストリームとして取得
 ### Webブラウザの対応状況
