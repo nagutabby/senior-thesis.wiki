@@ -27,7 +27,8 @@
 - 同じ文書に添付された、異なる閲覧コンテキストで実行される2つの別々のスクリプトが直接通信して、双方向のチャンネルを介して相互にメッセージをやり取りする
 ### Clipboard API
 - クリップボードを使用
-
+### Compression Streams API
+- gzipやdeflateを使用してストリームデータを圧縮したり展開したりする
 
 ## Backgroud Fetch API
 - 動画、音声、ソフトウェアのような、ダウンロードに時間がかかる(大容量の)コンテンツを効率良く処理
@@ -75,11 +76,6 @@
 - Chrome: ✅
 - Firefox: ❌
 
-## Compression Streams API
-- gzipやdeflateを使用してストリームデータを圧縮したり展開したりする
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Console API
 - 開発者がデバッグ作業を行えるようにする
 ### Webブラウザの対応状況
