@@ -8,11 +8,12 @@
 
 # Web APIの調査
 参考: https://developer.mozilla.org/ja/docs/Web/API
-## Audio Output Devices API
+## ChromeとFirefoxが対応しているAPI
+### Audio Output Devices API
 - 音声を出力するデバイスをどれにするかをユーザーに尋ねる
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
+### Background Tasks API
+- ユーザーエージェントによって自動的に実行されるタスクをキューに登録
+
 ## Backgroud Fetch API
 - 動画、音声、ソフトウェアのような、ダウンロードに時間がかかる(大容量の)コンテンツを効率良く処理
 ### Webブラウザの対応状況
@@ -23,11 +24,6 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Background Tasks API
-- ユーザーエージェントによって自動的に実行されるタスクをキューに登録
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Barcode Detection API
 - 線形および二次元のバーコードを画像内から検出
 ### Webブラウザの対応状況
