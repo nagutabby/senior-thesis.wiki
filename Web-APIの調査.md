@@ -147,7 +147,17 @@
 - Webアプリのスクリプトの処理をバックグラウンドで実行
 ### WebGL
 インタラクティブな3Dや2Dのグラフィックをレンダリング
-
+### WebRTC API
+- Web Real-Time Communicationの略称
+- Webブラウザ間で直接、任意のデータを交換したり音声/映像ストリームを送受信したりできるようにする
+### WebTransport API
+- HTTP/3 Transportを使用してクライアントとサーバーの間でデータを送受信
+- WebSocketの後継
+### WebVTT
+- Web Video Text Tracks formatの略称
+- track要素を使用して字幕やキャプションなどの時間指定のテキストトラックを表示
+### WebSocket API
+- クライアントとサーバーの間で対話的な通信セッションを開く
 
 
 
@@ -368,39 +378,16 @@ Webブラウザのナビゲーションアクションを開始したり、中�
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## WebRTC API
-- Web Real-Time Communicationの略称
-- Webブラウザ間で直接、任意のデータを交換したり音声/映像ストリームを送受信したりできるようにする
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## WebTransport API
-- HTTP/3 Transportを使用してクライアントとサーバーの間でデータを送受信
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-- WebSocketの後継
 ## WebUSB API
 - USB(Universal Serial Bus)をより安全で簡単に使えるようにする
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## WebVTT
-- Web Video Text Tracks formatの略称
-- track要素を使用して字幕やキャプションなどの時間指定のテキストトラックを表示
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## WebXR Device API
 - 仮想現実(Virtual Reality, VR)や拡張現実(Augmented Reality, AR)を使用した3Dシーンのレンダリングに対応するために、端末の位置や姿勢、現実の風景などをJavaScriptで取得
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## WebSocket API
-- クライアントとサーバーの間で対話的な通信セッションを開く
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Window Controls Overlay API
 PCでWebアプリを表示した際に、Webアプリのクライアント領域を拡張することで、Webアプリをデスクトップネイティブアプリのように見せる
 ### Webブラウザの対応状況
