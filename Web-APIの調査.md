@@ -21,9 +21,12 @@
 - 順序付きの箇条書きの連番(マーカー)や章番号などのカウンタースタイルを設定
 ### CSS Font Loading API(Experimental)
 - フォントリソースを動的にロード
-
-
-
+### Canvas API
+- JavaScriptとHTMLのcanvas要素によってグラフィックを描く
+### Channel Messaging API
+- 同じ文書に添付された、異なる閲覧コンテキストで実行される2つの別々のスクリプトが直接通信して、双方向のチャンネルを介して相互にメッセージをやり取りする
+### Clipboard API
+- クリップボードを使用
 
 
 ## Backgroud Fetch API
@@ -71,21 +74,7 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Canvas API
-- JavaScriptとHTMLのcanvas要素によってグラフィックを描く
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Channel Messaging API
-- 同じ文書に添付された、異なる閲覧コンテキストで実行される2つの別々のスクリプトが直接通信して、双方向のチャンネルを介して相互にメッセージをやり取りする
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Clipboard API
-- クリップボードを使用
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
+
 ## Compression Streams API
 - gzipやdeflateを使用してストリームデータを圧縮したり展開したりする
 ### Webブラウザの対応状況
