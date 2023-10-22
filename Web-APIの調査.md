@@ -71,9 +71,10 @@
 ### Media Capture and Streams API
 - WebRTCに関連したAPI
 - ストリームを操作するためのインターフェイスとメソッド、データを非同期に使用する際の成功とエラーのコールバック、データの処理中に発行されるイベントを提供
-
-
-
+### Intersection Observer API
+- ある要素がその祖先要素や文書の最上位のビューポートと交差する変化を非同期で監視
+### Media Session API
+- メディア通知をカスタマイズする
 
 
 ## Backgroud Fetch API
@@ -162,11 +163,6 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Intersection Observer API
-- ある要素がその祖先要素や文書の最上位のビューポートと交差する変化を非同期で監視
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Keyboard API
 - 物理キーボードを操作
 ### Webブラウザの対応状況
@@ -182,11 +178,6 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Media Session API
-- メディア通知をカスタマイズする
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Media Source Extensions API
 - プラグインを使用せずにストリーミングメディアを利用できるようにする
 ### Webブラウザの対応状況
