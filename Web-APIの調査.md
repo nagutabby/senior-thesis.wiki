@@ -35,6 +35,12 @@
 - Webサイトが、ユーザー、連携アカウント、公開鍵の資格情報を取得したり保存したりできるようにする
 ### Device orientation events
 - 端末の向きや動きを検出できるようにする
+### Encoding API
+- 様々な文字コードを扱う
+### Encrypted Media Extensions API
+- デジタル著作権管理(DRM)システムの一部であるコンテンツ暗号解除モジュール(CDM)にアクセス
+
+
 
 
 ## Backgroud Fetch API
@@ -98,16 +104,6 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Encoding API
-- 様々な文字コードを扱う
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Encrypted Media Extensions API
-- デジタル著作権管理(DRM)システムの一部であるコンテンツ暗号解除モジュール(CDM)にアクセス
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## EyeDropper API
 - スポイトツールを作るための仕組みを提供
 ### Webブラウザの対応状況
