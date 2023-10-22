@@ -84,6 +84,12 @@
 - 文書の表示、非表示のイベントを監視
 ### Performance API
 - Webアプリのパフォーマンスを測定する
+### Permissions API
+- APIの現在のパーミッションの状態を確認
+### Pointer events
+ポインティング機器に対して発生するDOMイベントのモデルを作成
+### Pointer Lock API
+- マウスの変化量に基づいた入力方法を提供
 
 
 
@@ -213,26 +219,11 @@ Webブラウザのナビゲーションアクションを開始したり、中�
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Permissions API
-- APIの現在のパーミッションの状態を確認
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Picture in Picture API
 - 他のウィンドウの上に常に浮かぶ動画ウィンドウを作成
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Pointer events
-ポインティング機器に対して発生するDOMイベントのモデルを作成
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Pointer Lock API
-- マウスの変化量に基づいた入力方法を提供
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Popover API
 - ポップオーバーコンテンツを表示
 ### Webブラウザの対応状況
