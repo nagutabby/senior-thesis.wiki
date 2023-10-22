@@ -8,6 +8,10 @@
 
 # Web APIの調査
 参考: https://developer.mozilla.org/ja/docs/Web/API
+## PWAでよく使用されるもの
+### Media Capture and Streams API
+- 端末のカメラとマイクにアクセス
+
 ## ChromeとFirefoxが対応しているAPI
 ### Audio Output Devices API
 - 音声を出力するデバイスをどれにするかをユーザーに尋ねる
