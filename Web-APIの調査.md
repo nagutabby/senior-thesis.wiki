@@ -75,6 +75,16 @@
 - ある要素がその祖先要素や文書の最上位のビューポートと交差する変化を非同期で監視
 ### Media Session API
 - メディア通知をカスタマイズする
+### Media Source Extensions API
+- プラグインを使用せずにストリーミングメディアを利用できるようにする
+### Media Stream Recording API
+- MediaStreamオブジェクトやHTMLMediaElementオブジェクトによって生成されたデータを取得
+### Page Visibility API
+- 現在ページが見えているかどうかを調べる
+- 文書の表示、非表示のイベントを監視
+### Performance API
+- Webアプリのパフォーマンスを測定する
+
 
 
 ## Backgroud Fetch API
@@ -178,16 +188,6 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Media Source Extensions API
-- プラグインを使用せずにストリーミングメディアを利用できるようにする
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Media Stream Recording API
-- MediaStreamオブジェクトやHTMLMediaElementオブジェクトによって生成されたデータを取得
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Navigation API
 Webブラウザのナビゲーションアクションを開始したり、中断したり、管理したりする
 ### Webブラウザの対応状況
@@ -198,12 +198,6 @@ Webブラウザのナビゲーションアクションを開始したり、中�
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Page Visibility API
-- 現在ページが見えているかどうかを調べる
-- 文書の表示、非表示のイベントを監視
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Payment Handler API
 - 別のサイトにリダイレクトせずに支払いを処理
 ### Webブラウザの対応状況
@@ -214,11 +208,6 @@ Webブラウザのナビゲーションアクションを開始したり、中�
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Performance API
-- Webアプリのパフォーマンスを測定する
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Web Periodic Background Synchronization API
 - Service Worker上で定期的にネットワーク通信ができる状況で実行されるタスクを登録
 ### Webブラウザの対応状況
