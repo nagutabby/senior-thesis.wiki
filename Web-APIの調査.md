@@ -29,6 +29,8 @@
 - クリップボードを使用
 ### Compression Streams API
 - gzipやdeflateを使用してストリームデータを圧縮したり展開したりする
+### Console API
+- 開発者がデバッグ作業を行えるようにする
 
 ## Backgroud Fetch API
 - 動画、音声、ソフトウェアのような、ダウンロードに時間がかかる(大容量の)コンテンツを効率良く処理
@@ -75,12 +77,6 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-
-## Console API
-- 開発者がデバッグ作業を行えるようにする
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Contact Picker API
 - 連絡先の一覧を表示して、その一覧から選択された項目の詳細をWebサイトやWebアプリで共有
 ### Webブラウザの対応状況
