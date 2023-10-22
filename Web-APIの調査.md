@@ -42,7 +42,10 @@
 ### Fetch API
 - リソースを取得するためのインターフェイスを提供
 - XMLHttpRequestより強力で柔軟な操作ができる
-
+### File API
+- Webアプリがファイルとそのコンテンツにアクセスできるようにする
+### File System Access API
+- ファイルの読み込み、書き込み、管理ができるようにする
 
 
 ## Backgroud Fetch API
@@ -116,16 +119,6 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## File API
-- Webアプリがファイルとそのコンテンツにアクセスできるようにする
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## File System Access API
-- ファイルの読み込み、書き込み、管理ができるようにする
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## File and Directory Entries API
 - ファイルに階層的にアクセスできるローカルファイルシステムをシミュレート
 ### Webブラウザの対応状況
