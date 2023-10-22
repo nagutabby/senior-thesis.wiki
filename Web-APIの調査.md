@@ -100,6 +100,14 @@
 - 画面の向きに関する情報を取得
 ### Selection API
 - ユーザーが選択している部分にアクセスしたり、その部分を操作したりする
+### Server sent events
+- クライアントからのリクエストなしに、サーバーからWebページにメッセージを送信
+### Service Worker API
+- Service workerをダウンロード、インストール、有効化する
+
+
+
+
 
 ## Backgroud Fetch API
 - 動画、音声、ソフトウェアのような、ダウンロードに時間がかかる(大容量の)コンテンツを効率良く処理
@@ -267,16 +275,6 @@ Webブラウザのナビゲーションアクションを開始したり、中�
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Server sent events
-- クライアントからのリクエストなしに、サーバーからWebページにメッセージを送信
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Service Worker API
-- Service workerをダウンロード、インストール、有効化する
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Storage API
 - どのくらいのスペースを使用できるかを調べる
 - すでにどのくらいのスペースを使用しているかを調べる
