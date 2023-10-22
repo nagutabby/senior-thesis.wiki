@@ -127,6 +127,15 @@
 - 音声を扱うためのシステムを提供
 ### Web Authentication API
 - 安全な二要素認証を実現
+### Web components
+- 再利用可能なカスタム要素を作成
+### Web Crypto API
+- 暗号化プリミティブを使用
+### Web Locks API
+- 非同期でリソースをロックしたり、そのロックを解除したりする
+### Web MIDI API
+- Musical Instrument Digital Inerface(MIDI)デバイスに接続して操作
+
 
 ## Backgroud Fetch API
 - 動画、音声、ソフトウェアのような、ダウンロードに時間がかかる(大容量の)コンテンツを効率良く処理
@@ -319,26 +328,6 @@ Webブラウザのナビゲーションアクションを開始したり、中�
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Web components
-- 再利用可能なカスタム要素を作成
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Web Crypto API
-- 暗号化プリミティブを使用
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Web Locks API
-- 非同期でリソースをロックしたり、そのロックを解除したりする
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Web MIDI API
-- Musical Instrument Digital Inerface(MIDI)デバイスに接続して操作
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Web NFC API
 - NFCによるデータ交換をNFC Data Exchange Format(NDEF)メッセージで行う
 ### Webブラウザの対応状況
