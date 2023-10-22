@@ -19,6 +19,12 @@
 - 同じオリジンの閲覧コンテキスト(ウィンドウ、タブ、フレーム、iframe)やワーカー間で通信できる
 ### CSS Counter Styles
 - 順序付きの箇条書きの連番(マーカー)や章番号などのカウンタースタイルを設定
+### CSS Font Loading API(Experimental)
+- フォントリソースを動的にロード
+
+
+
+
 
 ## Backgroud Fetch API
 - 動画、音声、ソフトウェアのような、ダウンロードに時間がかかる(大容量の)コンテンツを効率良く処理
@@ -50,11 +56,6 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## CSS Font Loading API(Experimental)
-- フォントリソースを動的にロード
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## CSS Painting API
 - JavaScriptを使用してコンテンツを描画
 ### Webブラウザの対応状況
