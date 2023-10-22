@@ -46,7 +46,10 @@
 - Webアプリがファイルとそのコンテンツにアクセスできるようにする
 ### File System Access API
 - ファイルの読み込み、書き込み、管理ができるようにする
-
+### File and Directory Entries API
+- ファイルに階層的にアクセスできるローカルファイルシステムをシミュレート
+### Fullscreen API
+- 特定の要素を全画面モードで表示
 
 ## Backgroud Fetch API
 - 動画、音声、ソフトウェアのような、ダウンロードに時間がかかる(大容量の)コンテンツを効率良く処理
@@ -119,16 +122,6 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## File and Directory Entries API
-- ファイルに階層的にアクセスできるローカルファイルシステムをシミュレート
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Fullscreen API
-- 特定の要素を全画面モードで表示
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Gamepad API
 - ゲームパッドやゲームのコントローラーにアクセスして、それらの信号に応答
 ### Webブラウザの対応状況
