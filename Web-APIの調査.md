@@ -54,6 +54,11 @@
 - ゲームパッドやゲームのコントローラーにアクセスして、それらの信号に応答
 ### Geolocation API
 - 端末の位置情報をWebアプリに提供
+### Geometry interfaces
+- 3Dや2Dグラフィックスを操作するためのインターフェイスを提供
+### HTML DOM API
+- DOMを介してHTML要素にアクセスしたり、HTMLを制御したりする
+
 
 
 ## Backgroud Fetch API
@@ -127,16 +132,6 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Geometry interfaces
-- 3Dや2Dグラフィックスを操作するためのインターフェイスを提供
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## HTML DOM API
-- DOMを介してHTML要素にアクセスしたり、HTMLを制御したりする
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## HTML Drag and Drop API
 - Webブラウザでドラッグ & ドロップ機能を使用する
 ### Webブラウザの対応状況
