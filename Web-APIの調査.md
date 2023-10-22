@@ -39,7 +39,9 @@
 - 様々な文字コードを扱う
 ### Encrypted Media Extensions API
 - デジタル著作権管理(DRM)システムの一部であるコンテンツ暗号解除モジュール(CDM)にアクセス
-
+### Fetch API
+- リソースを取得するためのインターフェイスを提供
+- XMLHttpRequestより強力で柔軟な操作ができる
 
 
 
@@ -114,12 +116,6 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Fetch API
-- リソースを取得するためのインターフェイスを提供
-- XMLHttpRequestより強力で柔軟な操作ができる
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## File API
 - Webアプリがファイルとそのコンテンツにアクセスできるようにする
 ### Webブラウザの対応状況
