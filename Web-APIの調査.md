@@ -117,8 +117,16 @@
 - マウス入力やキーボード入力などのユーザーインタラクションを処理する
 ### URL API
 - URLを操作する
-
-
+### Vibration API
+- バイブレーションハードウェアにアクセス
+### Visual Viewport API
+- ウィンドウのVisual Viewportのプロパティを変更
+### Web Animations API
+- JavaScriptでアニメーションを付ける
+### Web Audio API
+- 音声を扱うためのシステムを提供
+### Web Authentication API
+- 安全な二要素認証を実現
 
 ## Backgroud Fetch API
 - 動画、音声、ソフトウェアのような、ダウンロードに時間がかかる(大容量の)コンテンツを効率良く処理
@@ -301,11 +309,6 @@ Webブラウザのナビゲーションアクションを開始したり、中�
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Vibration API
-- バイブレーションハードウェアにアクセス
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## View Transitions API
 - アニメーションによる異なるDOM状態の間の遷移を簡単に作成
 ### Webブラウザの対応状況
@@ -316,26 +319,6 @@ Webブラウザのナビゲーションアクションを開始したり、中�
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Visual Viewport API
-- ウィンドウのVisual Viewportのプロパティを変更
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Web Animations API
-- JavaScriptでアニメーションを付ける
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Web Audio API
-- 音声を扱うためのシステムを提供
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Web Authentication API
-- 安全な二要素認証を実現
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Web components
 - 再利用可能なカスタム要素を作成
 ### Webブラウザの対応状況
