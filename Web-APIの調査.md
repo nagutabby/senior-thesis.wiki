@@ -135,6 +135,14 @@
 - 非同期でリソースをロックしたり、そのロックを解除したりする
 ### Web MIDI API
 - Musical Instrument Digital Inerface(MIDI)デバイスに接続して操作
+### Notifications API
+- ユーザーに表示するシステム通知を制御
+### Web Share API
+- テキスト、リンク、ファイルなどのコンテンツを任意の共有ターゲットに共有
+### Web Speech API
+- 音声データをWebアプリに組み入れる
+### Web Storage API
+- Cookieより直感的な方法でキーと値のペアをWebブラウザに保存
 
 
 ## Backgroud Fetch API
@@ -333,26 +341,6 @@ Webブラウザのナビゲーションアクションを開始したり、中�
 ### Webブラウザの対応状況
 - Chrome: ❌
 - Firefox: ❌
-## Notifications API
-- ユーザーに表示するシステム通知を制御
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Web Share API
-- テキスト、リンク、ファイルなどのコンテンツを任意の共有ターゲットに共有
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Web Speech API
-- 音声データをWebアプリに組み入れる
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Web Storage API
-- Cookieより直感的な方法でキーと値のペアをWebブラウザに保存
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Web Workers API
 - Webアプリのスクリプトの処理をバックグラウンドで実行
 ### Webブラウザの対応状況
