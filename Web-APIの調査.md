@@ -13,6 +13,12 @@
 - 音声を出力するデバイスをどれにするかをユーザーに尋ねる
 ### Background Tasks API
 - ユーザーエージェントによって自動的に実行されるタスクをキューに登録
+### Beacon API
+- クライアント側でのイベントやセッションデータなどの統計情報をサーバーに送信
+### Broadcast Channel API
+- 同じオリジンの閲覧コンテキスト(ウィンドウ、タブ、フレーム、iframe)やワーカー間で通信できる
+### CSS Counter Styles
+- 順序付きの箇条書きの連番(マーカー)や章番号などのカウンタースタイルを設定
 
 ## Backgroud Fetch API
 - 動画、音声、ソフトウェアのような、ダウンロードに時間がかかる(大容量の)コンテンツを効率良く処理
@@ -34,26 +40,11 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Beacon API
-- クライアント側でのイベントやセッションデータなどの統計情報をサーバーに送信
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Web Bluetooth API
 - Bluetooth Low Energyの周辺機器に接続して操作
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Broadcast Channel API
-- 同じオリジンの閲覧コンテキスト(ウィンドウ、タブ、フレーム、iframe)やワーカー間で通信できる
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## CSS Counter Styles
-- 順序付きの箇条書きの連番(マーカー)や章番号などのカウンタースタイルを設定
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## CSS Custom Highlight API(Experimental)
 - ドキュメント上の任意のテキスト範囲にスタイルを適用
 ### Webブラウザの対応状況
