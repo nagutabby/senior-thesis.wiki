@@ -31,6 +31,11 @@
 - gzipやdeflateを使用してストリームデータを圧縮したり展開したりする
 ### Console API
 - 開発者がデバッグ作業を行えるようにする
+### Credential Management API
+- Webサイトが、ユーザー、連携アカウント、公開鍵の資格情報を取得したり保存したりできるようにする
+### Device orientation events
+- 端末の向きや動きを検出できるようにする
+
 
 ## Backgroud Fetch API
 - 動画、音声、ソフトウェアのような、ダウンロードに時間がかかる(大容量の)コンテンツを効率良く処理
@@ -93,16 +98,6 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Credential Management API
-- Webサイトが、ユーザー、連携アカウント、公開鍵の資格情報を取得したり保存したりできるようにする
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## Device orientation events
-- 端末の向きや動きを検出できるようにする
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Encoding API
 - 様々な文字コードを扱う
 ### Webブラウザの対応状況
