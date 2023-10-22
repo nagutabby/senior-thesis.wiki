@@ -96,7 +96,10 @@
 ### Resize Observer API
 - 要素のサイズ変化を監視
 - 要素のサイズが変化するたびにオブザーバーに報告できる
-
+### Screen Orientation API
+- 画面の向きに関する情報を取得
+### Selection API
+- ユーザーが選択している部分にアクセスしたり、その部分を操作したりする
 
 ## Backgroud Fetch API
 - 動画、音声、ソフトウェアのような、ダウンロードに時間がかかる(大容量の)コンテンツを効率良く処理
@@ -254,21 +257,11 @@ Webブラウザのナビゲーションアクションを開始したり、中�
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Screen Orientation API
-- 画面の向きに関する情報を取得
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Screen Wake Lock API
 - Webアプリの実行を継続する必要がある場合に、端末が画面を暗くしたりロックしたりするのを防ぐ
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Selection API
-- ユーザーが選択している部分にアクセスしたり、その部分を操作したりする
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Sensor APIs
 - 端末のセンサーにアクセス
 ### Webブラウザの対応状況
