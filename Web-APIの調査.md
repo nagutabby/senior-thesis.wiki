@@ -62,7 +62,10 @@
 - Webブラウザでドラッグ & ドロップ機能を使用する
 ### History API
 - Webブラウザのセッション履歴にアクセス
-
+### Media Stream Image Capture API
+- カメラで写真を撮影したり映像をストリーミングしたりする
+### IndexedDB API
+- ファイルやblobを含む大量の構造化データをクライアント側で保存する
 
 ## Backgroud Fetch API
 - 動画、音声、ソフトウェアのような、ダウンロードに時間がかかる(大容量の)コンテンツを効率良く処理
@@ -145,16 +148,6 @@
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## Media Stream Image Capture API
-- カメラで写真を撮影したり映像をストリーミングしたりする
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
-## IndexedDB API
-- ファイルやblobを含む大量の構造化データをクライアント側で保存する
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## Ink API
 - ポインターイベントを使用して滑らかなペンストロークを描く
 ### Webブラウザの対応状況
