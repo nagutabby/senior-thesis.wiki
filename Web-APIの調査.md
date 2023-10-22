@@ -143,6 +143,12 @@
 - 音声データをWebアプリに組み入れる
 ### Web Storage API
 - Cookieより直感的な方法でキーと値のペアをWebブラウザに保存
+### Web Workers API
+- Webアプリのスクリプトの処理をバックグラウンドで実行
+### WebGL
+インタラクティブな3Dや2Dのグラフィックをレンダリング
+
+
 
 
 ## Backgroud Fetch API
@@ -341,21 +347,11 @@ Webブラウザのナビゲーションアクションを開始したり、中�
 ### Webブラウザの対応状況
 - Chrome: ❌
 - Firefox: ❌
-## Web Workers API
-- Webアプリのスクリプトの処理をバックグラウンドで実行
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## WebCodecs API
 - Webブラウザにすでに存在するコーデックを使用して音声や動画をエンコードしたりデコードしたりする
 ### Webブラウザの対応状況
 - Chrome: ✅
 - Firefox: ❌
-## WebGL
-インタラクティブな3Dや2Dのグラフィックをレンダリング
-### Webブラウザの対応状況
-- Chrome: ✅
-- Firefox: ✅
 ## WebGPU API
 - GPUを使用
 - WebGLの後継
