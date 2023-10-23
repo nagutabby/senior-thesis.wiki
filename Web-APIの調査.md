@@ -35,6 +35,8 @@ Bluetooth Low Energy(BLE)端末に接続して、端末から値を読み取っ�
 画像に含まれるバーコードやQRコードを検出
 ### MediaStream Recording API
 端末のカメラを使用した録画や、端末のマイクを使用した録音を行う
+### Web NFC API
+NFCタグから値を読み取ったり、NFCタグに値を書き込んだりする
 
 ## ChromeとFirefoxが対応しているAPI
 ### Audio Output Devices API
