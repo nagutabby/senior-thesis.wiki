@@ -25,7 +25,11 @@
 - 端末に保存されているクレジットカードなどの情報を使用してWeb上で支払いを行う
 ### DeviceMotionEvent
 -  端末の位置と方向の変化の速度に関する情報を提供
-### 
+### SpeechSynthesis
+テキストコンテンツを読み上げる
+### Geolocation API
+端末の位置情報をWebアプリと共有
+
 
 ## ChromeとFirefoxが対応しているAPI
 ### Audio Output Devices API
