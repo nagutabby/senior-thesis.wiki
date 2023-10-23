@@ -29,7 +29,8 @@
 テキストコンテンツを読み上げる
 ### Geolocation API
 端末の位置情報をWebアプリと共有
-
+### Web Share API
+- 端末に標準で用意されているシェアの仕組みを使用してテキスト、URL、ファイルを共有
 
 ## ChromeとFirefoxが対応しているAPI
 ### Audio Output Devices API
