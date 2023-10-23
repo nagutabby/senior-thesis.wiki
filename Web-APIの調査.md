@@ -45,6 +45,12 @@ NFCタグから値を読み取ったり、NFCタグに値を書き込んだり�
 1つ以上の接触点の接触状態の変化に関する情報を提供
 ### Push APIとNotifications API
 Push APIがサーバーから通知用のメッセージを受け取り、Notifications APIが端末に通知用のメッセージを送る
+### Web Authentication API
+生体認証やセキュリティキーを使用してパスワードなしで認証
+### Shape Detection API
+画像に含まれる顔やテキストを検出
+### 
+
 
 ## ChromeとFirefoxが対応しているAPI
 ### Audio Output Devices API
