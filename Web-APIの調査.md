@@ -17,7 +17,12 @@
 - 端末に保存されている連絡先を選択
 ### File System Access API
 - 端末のネイティブファイルシステムにアクセス
-
+### Vibration API
+- 端末を振動させる
+### Web Bluetooth API
+- Bluetooth Low Energy(BLE)端末に接続して、端末から値を読み取ったり、端末に値を書き込んだりする
+### Payment Request API
+端末に保存されているクレジットカードの情報などを使用してWeb上で支払いを行う
 
 ## ChromeとFirefoxが対応しているAPI
 ### Audio Output Devices API
