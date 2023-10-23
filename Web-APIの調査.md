@@ -10,7 +10,7 @@
 - 参考
   - https://developer.mozilla.org/ja/docs/Web/API
   - https://whatpwacando.today/
-## PWAが端末にアクセスするためのAPI
+## PWAが端末にアクセスするためのAPI、イベント、インターフェイス
 ### Media Capture and Streams API
 - 端末のカメラとマイクにアクセス
 ### Contact Picker API
@@ -22,7 +22,10 @@
 ### Web Bluetooth API
 - Bluetooth Low Energy(BLE)端末に接続して、端末から値を読み取ったり、端末に値を書き込んだりする
 ### Payment Request API
-端末に保存されているクレジットカードなどの情報を使用してWeb上で支払いを行う
+- 端末に保存されているクレジットカードなどの情報を使用してWeb上で支払いを行う
+### DeviceMotionEvent
+-  端末の位置と方向の変化の速度に関する情報を提供
+### 
 
 ## ChromeとFirefoxが対応しているAPI
 ### Audio Output Devices API
