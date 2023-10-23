@@ -7,7 +7,9 @@
 - HTMLレンダリングエンジンとしてGeckoを使用
 
 # Web APIの調査
-参考: https://developer.mozilla.org/ja/docs/Web/API
+- 参考
+  - https://developer.mozilla.org/ja/docs/Web/API
+  - https://whatpwacando.today/
 ## PWAが端末にアクセスするためのAPI
 ### Media Capture and Streams API
 - 端末のカメラとマイクにアクセス
