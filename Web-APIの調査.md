@@ -8,9 +8,14 @@
 
 # Web APIの調査
 参考: https://developer.mozilla.org/ja/docs/Web/API
-## PWAでよく使用されるもの
+## PWAが端末にアクセスするためのAPI
 ### Media Capture and Streams API
 - 端末のカメラとマイクにアクセス
+### Contact Picker API
+- 端末に保存されている連絡先を選択
+### File System Access API
+- 端末のネイティブファイルシステムにアクセス
+
 
 ## ChromeとFirefoxが対応しているAPI
 ### Audio Output Devices API
