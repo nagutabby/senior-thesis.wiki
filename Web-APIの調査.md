@@ -27,6 +27,8 @@ Bluetooth Low Energy(BLE)端末に接続して、端末から値を読み取っ�
 端末の位置と方向の変化の速度に関する情報を提供
 ### SpeechSynthesis
 テキストコンテンツを読み上げる
+### SpeechRecognition
+音声を認識
 ### Geolocation API
 端末の位置情報をWebアプリと共有
 ### Web Share API
@@ -41,6 +43,7 @@ NFCタグから値を読み取ったり、NFCタグに値を書き込んだり�
 端末が画面を暗くしたり画面をロックしたりするのを防ぐ
 ### TouchEvent
 1つ以上の接触点の接触状態の変化に関する情報を提供
+###
 
 ## ChromeとFirefoxが対応しているAPI
 ### Audio Output Devices API
