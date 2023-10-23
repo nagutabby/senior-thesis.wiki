@@ -1,10 +1,10 @@
 # Chrome, Edge, Safari, Firefoxの特徴
 ## Chrome
-- HTMLレンダリングエンジンとしてBlinkを使用
+HTMLレンダリングエンジンとしてBlinkを使用
 ## Safari
-- HTMLレンダリングエンジンとしてWebKitを使用
+HTMLレンダリングエンジンとしてWebKitを使用
 ## Firefox
-- HTMLレンダリングエンジンとしてGeckoを使用
+HTMLレンダリングエンジンとしてGeckoを使用
 
 # Web APIの調査
 - 参考
@@ -12,25 +12,29 @@
   - https://whatpwacando.today/
 ## PWAが端末にアクセスするためのAPI、イベント、インターフェイス
 ### Media Capture and Streams API
-- 端末のカメラとマイクにアクセス
+端末のカメラとマイクにアクセス
 ### Contact Picker API
-- 端末に保存されている連絡先を選択
+端末に保存されている連絡先を選択
 ### File System Access API
-- 端末のネイティブファイルシステムにアクセス
+端末のネイティブファイルシステムにアクセス
 ### Vibration API
-- 端末を振動させる
+端末を振動させる
 ### Web Bluetooth API
-- Bluetooth Low Energy(BLE)端末に接続して、端末から値を読み取ったり、端末に値を書き込んだりする
+Bluetooth Low Energy(BLE)端末に接続して、端末から値を読み取ったり、端末に値を書き込んだりする
 ### Payment Request API
-- 端末に保存されているクレジットカードなどの情報を使用してWeb上で支払いを行う
+端末に保存されているクレジットカードなどの情報を使用してWeb上で支払いを行う
 ### DeviceMotionEvent
--  端末の位置と方向の変化の速度に関する情報を提供
+端末の位置と方向の変化の速度に関する情報を提供
 ### SpeechSynthesis
 テキストコンテンツを読み上げる
 ### Geolocation API
 端末の位置情報をWebアプリと共有
 ### Web Share API
-- 端末に標準で用意されているシェアの仕組みを使用してテキスト、URL、ファイルを共有
+端末に標準で用意されているシェアの仕組みを使用してテキスト、URL、ファイルを共有
+### Barcode Detection API
+画像に含まれるバーコードやQRコードを検出
+### MediaStream Recording API
+端末のカメラを使用した録画や、端末のマイクを使用した録音を行う
 
 ## ChromeとFirefoxが対応しているAPI
 ### Audio Output Devices API
