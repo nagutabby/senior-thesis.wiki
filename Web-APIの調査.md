@@ -49,8 +49,14 @@ Push APIがサーバーから通知用のメッセージを受け取り、Notifi
 生体認証やセキュリティキーを使用してパスワードなしで認証
 ### Shape Detection API
 画像に含まれる顔やテキストを検出
-### 
-
+### Media Session API
+端末のロック画面にメディア再生のためのコントロールを表示
+### DeviceOrientationEvent
+端末の物理的な向きに関する情報を提供
+### Network Information API
+端末の接続に関する情報を提供
+### Background Sync API
+Webアプリがオフラインのときにタスクを延期し、ネットワーク接続が復元されたときにタスクを実行
 
 ## ChromeとFirefoxが対応しているAPI
 ### Audio Output Devices API
