@@ -1,5 +1,5 @@
 # Chrome, Edge, Safari, Firefoxの特徴
-## Chrome
+## Chrome, Edge
 HTMLレンダリングエンジンとしてBlinkを使用
 ## Safari
 HTMLレンダリングエンジンとしてWebKitを使用
