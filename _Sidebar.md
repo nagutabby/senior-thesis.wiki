@@ -96,18 +96,6 @@
       </details>
     </ul>
   </details>
-  <li>用語</li>
-  <details close>
-    <summary>一覧</summary>
-    <ul>
-      <li>
-        <a href="https://github.com/nagutabby/senior-thesis/wiki/Data-Execution-Prevention">Data Execution Prevention</a>
-      </li>
-      <li>
-        <a href="https://github.com/nagutabby/senior-thesis/wiki/Stack-Smashing-Protection">Stack Smashing Protection</a>
-      </li>
-    </ul>
-  </details>
   <li>資料</li>
   <li>読んだ論文</li>
   <details close>
