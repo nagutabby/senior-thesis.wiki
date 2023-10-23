@@ -96,7 +96,6 @@
       </details>
     </ul>
   </details>
-  <li>資料</li>
   <li>読んだ論文</li>
   <details close>
     <summary>一覧</summary>
