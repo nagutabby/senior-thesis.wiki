@@ -43,7 +43,8 @@ NFCタグから値を読み取ったり、NFCタグに値を書き込んだり�
 端末が画面を暗くしたり画面をロックしたりするのを防ぐ
 ### TouchEvent
 1つ以上の接触点の接触状態の変化に関する情報を提供
-###
+### Push APIとNotifications API
+Push APIがサーバーから通知用のメッセージを受け取り、Notifications APIが端末に通知用のメッセージを送る
 
 ## ChromeとFirefoxが対応しているAPI
 ### Audio Output Devices API
