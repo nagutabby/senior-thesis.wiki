@@ -1,10 +1,10 @@
 # Chrome, Edge, Safari, Firefoxの特徴
 ## Chrome, Edge
-HTMLレンダリングエンジンとしてBlinkを使用
+HTMLレンダリングエンジン: Blink
 ## Safari
-HTMLレンダリングエンジンとしてWebKitを使用
+HTMLレンダリングエンジン: WebKit
 ## Firefox
-HTMLレンダリングエンジンとしてGeckoを使用
+HTMLレンダリングエンジン: Gecko
 
 # Web APIの調査
 - 参考
@@ -37,6 +37,10 @@ Bluetooth Low Energy(BLE)端末に接続して、端末から値を読み取っ�
 端末のカメラを使用した録画や、端末のマイクを使用した録音を行う
 ### Web NFC API
 NFCタグから値を読み取ったり、NFCタグに値を書き込んだりする
+### Screen Wake Lock API
+端末が画面を暗くしたり画面をロックしたりするのを防ぐ
+### TouchEvent
+1つ以上の接触点の接触状態の変化に関する情報を提供
 
 ## ChromeとFirefoxが対応しているAPI
 ### Audio Output Devices API
