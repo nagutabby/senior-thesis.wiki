@@ -22,7 +22,7 @@
 ### Web Bluetooth API
 - Bluetooth Low Energy(BLE)端末に接続して、端末から値を読み取ったり、端末に値を書き込んだりする
 ### Payment Request API
-端末に保存されているクレジットカードの情報などを使用してWeb上で支払いを行う
+端末に保存されているクレジットカードなどの情報を使用してWeb上で支払いを行う
 
 ## ChromeとFirefoxが対応しているAPI
 ### Audio Output Devices API
