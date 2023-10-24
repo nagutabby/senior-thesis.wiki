@@ -1,11 +1,3 @@
-# Chrome, Edge, Safari, Firefoxの特徴
-## Chrome, Edge
-HTMLレンダリングエンジン: Blink
-## Safari
-HTMLレンダリングエンジン: WebKit
-## Firefox
-HTMLレンダリングエンジン: Gecko
-
 # Web APIの調査
 - 参考
   - https://developer.mozilla.org/ja/docs/Web/API
