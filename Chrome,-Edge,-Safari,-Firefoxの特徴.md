@@ -1,8 +1,11 @@
 # Chrome, Edge, Safari, Firefoxの特徴
-## Chrome, Edge
-HTMLレンダリングエンジン: Blink
+## Chrome
+- HTMLレンダリングエンジン: Blink
+
+## Edge
+- HTMLレンダリングエンジン: Blink
 ## Safari
-HTMLレンダリングエンジン: WebKit
+- HTMLレンダリングエンジン: WebKit
 ## Firefox
-HTMLレンダリングエンジン: Gecko
+- HTMLレンダリングエンジン: Gecko
 
