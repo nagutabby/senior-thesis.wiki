@@ -30,6 +30,13 @@
 ## Safari
 - HTMLレンダリングエンジン: WebKit
 - JavaScriptエンジン: Nitro
+- チャンネル
+  - 参考: https://developer.apple.com/safari/resources/
+  - Beta
+  - Technology Preview
+- シェア
+  - 参考: https://gs.statcounter.com/browser-market-share
+ 　　- 2023年9月時点: 第2位、およそ20%
 ## Firefox
 - HTMLレンダリングエンジン: Gecko
   - iOS版のみWebKit
