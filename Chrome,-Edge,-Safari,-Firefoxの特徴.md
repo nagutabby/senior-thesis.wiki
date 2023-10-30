@@ -12,7 +12,7 @@
   - Canary
 - シェア
   - 参考: https://gs.statcounter.com/browser-market-share
- 　　- 2023年9月時点: 第1位、およそ63%
+ 　　- 2023年9月時点: およそ63%
 ## Edge
 - HTMLレンダリングエンジン: Blink
   - iOS版のみWebKit
@@ -26,12 +26,13 @@
   - Canary
 - シェア
   - 参考: https://gs.statcounter.com/browser-market-share
- 　　- 2023年9月時点: 第3位、およそ5%
+ 　　- 2023年9月時点: およそ5%
 ## Safari
 - HTMLレンダリングエンジン: WebKit
 - JavaScriptエンジン: Nitro
 - チャンネル
   - 参考: https://developer.apple.com/safari/resources/
+  - Safari
   - Beta
   - Technology Preview
 - シェア
@@ -40,5 +41,14 @@
 ## Firefox
 - HTMLレンダリングエンジン: Gecko
   - iOS版のみWebKit
-
-
+- JavaScriptエンジン: SpiderMonkey
+- チャンネル
+  - 参考: https://www.mozilla.org/ja/firefox/channel/desktop/
+  - Firefox
+  - ESR
+  - Beta
+  - Developer Edition
+  - Nightly
+- シェア
+  - 参考: https://gs.statcounter.com/browser-market-share
+ 　　- 2023年9月時点: およそ3%
