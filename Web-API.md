@@ -1,4 +1,4 @@
-# Web APIの調査
+# Web API
 - 参考
   - https://developer.mozilla.org/ja/docs/Web/API
   - https://whatpwacando.today/
