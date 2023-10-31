@@ -1,4 +1,5 @@
 # IEEE Citation
+```tex
 @article{FORGE2020101975,
 title = {Forming a 5G strategy for developing countries: A note for policy makers},
 journal = {Telecommunications Policy},
@@ -11,3 +12,6 @@ doi = {https://doi.org/10.1016/j.telpol.2020.101975},
 url = {https://www.sciencedirect.com/science/article/pii/S0308596120300677},
 author = {S. Forge and K. Vu},
 }
+```
+
+# 概要
