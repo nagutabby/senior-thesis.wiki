@@ -24,3 +24,7 @@
 - 世界のどの地域においても、15歳から24歳までの人々は、それより年上の人々や若い人々よりインターネットとのつながりが強い
 - 高所得経済圏と上位中所得経済圏における、15歳から24歳までの人々のインターネット普及率は95%以上
 - 低所得国の15歳から24歳までの人口と残りの人口のインターネット普及率は、それぞれ39%と23%
+
+# Internet use in rural areas is slowly catching up with urban areas
+- 参考: https://www.itu.int/itu-d/reports/statistics/2022/11/24/ff22-internet-use-in-urban-and-rural-areas/
+- 
