@@ -17,4 +17,4 @@
 - 小島嶼開発途上国(Small Island Developing State, SIDS)は、インターネット利用率に関係なく男女平等スコアが適切な値になっており、男女平等に達している
 
 # Youth Internet use
-- 
+- 参考: https://www.itu.int/itu-d/reports/statistics/2022/11/24/ff22-youth-internet-use/
