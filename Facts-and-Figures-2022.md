@@ -5,3 +5,5 @@
 - アジア諸国とアジア太平洋諸国では、人口の約3分の2(それぞれ70%と64％)がインターネットを使用している
 - アフリカの平均インターネット普及率は人口のわずか40%
 - 後発開発途上国(Least Developed Country, LDC)や内陸開発途上国(Landlocked Developing Country, LLDC)では、人口の36%しかオンラインに接続していない
+
+# The gender digital divide
