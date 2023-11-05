@@ -7,3 +7,5 @@
 - 後発開発途上国(Least Developed Country, LDC)や内陸開発途上国(Landlocked Developing Country, LLDC)では、人口の36%しかオンラインに接続していない
 
 # The gender digital divide
+- 世界全体の男性の69%がインターネットを使用しているのに対し、女性は63%
+  - 2022年時点で、インターネットを使用する男性の数が女性の数より2億5,900万人多くなることを意味する
