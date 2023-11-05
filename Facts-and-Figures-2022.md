@@ -35,5 +35,5 @@
       - 2019年時点の比率である約4から減少している
     - アジア太平洋地域では、2022年時点でこの比率は1.8で、3年前の比率である2.4から減少している
 
-# Mobile broadband subscriptions continue to grow strongly
+# Subscriptions
 参考: https://www.itu.int/itu-d/reports/statistics/2022/11/24/ff22-subscriptions/
