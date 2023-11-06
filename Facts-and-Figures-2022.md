@@ -101,3 +101,6 @@
   - アメリカ大陸では、地方人口の22%がモバイル信号を全く受信できず、5%が2Gネットワークにしかアクセスできない
     - つまり27%がインターネットにアクセスできない
   - アフリカでは地方人口の15%がモバイル信号を全く受信できず、14%が2Gネットワークにしかアクセスできない
+
+# International bandwidth usage
+- 参考: https://www.itu.int/itu-d/reports/statistics/2022/11/24/ff22-international-bandwidth-usage/
