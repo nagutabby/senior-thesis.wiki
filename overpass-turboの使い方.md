@@ -31,27 +31,27 @@ out;
 [overpass turbo](https://overpass-turbo.eu/)で生クエリをテストできる
 
 # overpas APIに投げる方法
-2の生クエリを例に説明する
+1の生クエリを例に説明する
 
 まず生クエリをURL文字列にエンコードする
 
 ```
-%5Bout%3Ajson%5D%3B%0D%0A++area%5Bname%3D%22%E6%9D%B1%E4%BA%AC%E9%83%BD%22%5D%3B%0D%0A++node%5Bname%5D%28area%29%5Btourism%3Dattraction%5D%3B%0D%0Aout%3B
+%5Bout%3Ajson%5D%3B%0D%0A++area%5Bname%3D%22%E6%9D%B1%E4%BA%AC%E9%83%BD%22%5D%3B%0D%0A++node%28area%29%5Btourism%3Dattraction%5D%3B%0D%0Aout%3B
 ```
 
 生クエリのURL文字列をdataパラメータにする
 
 ```
-data=%5Bout%3Ajson%5D%3B%0D%0A++area%5Bname%3D%22%E6%9D%B1%E4%BA%AC%E9%83%BD%22%5D%3B%0D%0A++node%5Bname%5D%28area%29%5Btourism%3Dattraction%5D%3B%0D%0Aout%3B
+data=%5Bout%3Ajson%5D%3B%0D%0A++area%5Bname%3D%22%E6%9D%B1%E4%BA%AC%E9%83%BD%22%5D%3B%0D%0A++node%28area%29%5Btourism%3Dattraction%5D%3B%0D%0Aout%3B
 ```
 
 `https://overpass-api.de/api/interpreter`にクエリパラメータとして渡す
 ```
-https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%3B%0D%0A++area%5Bname%3D%22%E6%9D%B1%E4%BA%AC%E9%83%BD%22%5D%3B%0D%0A++node%5Bname%5D%28area%29%5Btourism%3Dattraction%5D%3B%0D%0Aout%3B
+https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%3B%0D%0A++area%5Bname%3D%22%E6%9D%B1%E4%BA%AC%E9%83%BD%22%5D%3B%0D%0A++node%28area%29%5Btourism%3Dattraction%5D%3B%0D%0Aout%3B
 ```
 
 `curl`でテストする
 
 ```
-curl 'https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%3B%0D%0A++area%5Bname%3D%22%E6%9D%B1%E4%BA%AC%E9%83%BD%22%5D%3B%0D%0A++node%5Bname%5D%28area%29%5Btourism%3Dattraction%5D%3B%0D%0Aout%3B'
+curl 'https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%3B%0D%0A++area%5Bname%3D%22%E6%9D%B1%E4%BA%AC%E9%83%BD%22%5D%3B%0D%0A++node%28area%29%5Btourism%3Dattraction%5D%3B%0D%0Aout%3B'
 ```
