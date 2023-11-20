@@ -9,6 +9,8 @@
 out body;
 ```
 
+生クエリは`https://overpass-turbo.eu/`でテストできる
+
 ### overpas APIに投げる方法
 まず生クエリをURL文字列にエンコードする
 
