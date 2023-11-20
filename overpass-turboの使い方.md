@@ -1,12 +1,12 @@
 # 特定の地域の観光名所をJSONで取得
-## 例: 金沢市
+## 例: 東京都
 ### 生クエリ
 
 ```sql
 [out:json];
-  area[name="金沢市"];
+  area[name="東京都"];
   node(area)[tourism=attraction];
-out body;
+out;
 ```
 
 生クエリは`https://overpass-turbo.eu/`でテストできる
