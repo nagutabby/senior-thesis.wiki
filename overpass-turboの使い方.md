@@ -1,6 +1,6 @@
-# 特定の地域の観光名所をJSONで取得
-## 例: 東京都
-### 生クエリ
+# 生クエリの書き方
+## 1. 特定の地域の観光名所をJSONで取得
+### 例: 東京都
 
 ```sql
 [out:json];
@@ -9,9 +9,20 @@
 out;
 ```
 
+## 2. 特定の地域の観光名所で、かつ名前が登録されている場所をJSONで取得
+### 例: 東京都
+
+```
+[out:json];
+  area[name="東京都"];
+  node[name](area)[tourism=attraction];
+out;
+```
+
 生クエリは`https://overpass-turbo.eu/`でテストできる
 
-### overpas APIに投げる方法
+
+# overpas APIに投げる方法
 まず生クエリをURL文字列にエンコードする
 
 ```
