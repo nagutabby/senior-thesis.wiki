@@ -28,7 +28,7 @@ out;
 out;
 ```
 
-[https://overpass-turbo.eu/](overpass turbo)で生クエリをテストできる
+(https://overpass-turbo.eu/)[overpass turbo]で生クエリをテストできる
 
 # overpas APIに投げる方法
 2の生クエリを例に説明する
