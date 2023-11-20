@@ -10,10 +10,10 @@ out body;
 
 ### overpas APIに投げるクエリ
 ```
-data=[out%3Ajson]%3B%0A%20 area[name%3D"金沢市"]%3B%0A%20 node(area)[tourism%3Dattraction]%3B%0Aout body%3B
+data=[out%3Ajson]%3B%0A%20area[name%3D"金沢市"]%3B%0A%20node(area)[tourism%3Dattraction]%3B%0Aoutbody%3B
 ```
 
 ### エンドポイントに投げるURL
 ```
-https://overpass-api.de/api/interpreter?data=[out%3Ajson]%3B%0A%20 area[name%3D"金沢市"]%3B%0A%20 node(area)[tourism%3Dattraction]%3B%0Aout body%3B
+https://overpass-api.de/api/interpreter?data=[out%3Ajson]%3B%0A%20area[name%3D"金沢市"]%3B%0A%20node(area)[tourism%3Dattraction]%3B%0Aoutbody%3B
 ```
