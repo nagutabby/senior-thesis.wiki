@@ -1,5 +1,6 @@
 # 生クエリの書き方
 ## 1. 特定の地域の観光名所をJSONで取得
+東京都の場合:
 
 ```sql
 [out:json];
@@ -9,11 +10,21 @@ out;
 ```
 
 ## 2. 特定の地域の観光名所で、かつ名前が登録されている場所をJSONで取得
+東京都の場合:
 
 ```
 [out:json];
   area[name="東京都"];
   node[name](area)[tourism=attraction];
+out;
+```
+
+## 3. 特定のIDを持つ地点をJSONで取得
+観世能楽堂の場合:
+
+```
+[out:json];
+  node(id: 252675438);
 out;
 ```
 
