@@ -30,7 +30,7 @@ out;
 
 [overpass turbo](https://overpass-turbo.eu/)で生クエリをテストできる
 
-# overpas APIに投げる方法
+# overpass APIに投げる方法
 1の生クエリを例に説明する
 
 まず生クエリをURL文字列にエンコードする
