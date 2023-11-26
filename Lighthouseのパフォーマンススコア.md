@@ -1,5 +1,6 @@
 # 検証環境
-Firefox 120.0, Lighthouse Node CLI 11.3.0
+* Chrome 119.0.6045.159, Official Build, arm64
+* Lighthouse Node CLI 11.3.0
 
 # プリレンダリングを有効にした場合
 ## Service Workerによるキャッシュ処理を有効にした場合
