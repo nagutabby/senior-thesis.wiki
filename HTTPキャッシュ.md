@@ -1,4 +1,4 @@
-# HTTPキャッシュ(ブラウザーキャッシュ)
+# HTTPキャッシュ
 - RFC 9111, HTTP Cachingで定義されている
 ## プライベートキャッシュ
 - 特定のクライアントに結びついたキャッシュ
@@ -23,8 +23,6 @@
 - Cache-ControlヘッダーやExpiresヘッダーが指定されていない状況で、特定の情報に基づいて生成されるキャッシュ
 - RFC 7234, Hypertext Transfer Protocol(HTTP/1.1): Cachingで定義されている
 - 明示的に有効期限が与えられておらず、かつHTTPレスポンスのステータスコードが200, 203, 204, 206, 300, 301, 404, 405, 410, 414, 501である場合に、Last-Modifiedヘッダーの値などの情報から有効期限を算出してネットワークレスポンスをキャッシュ
-
-
-# 参考
+## 参考
 - https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching
 
