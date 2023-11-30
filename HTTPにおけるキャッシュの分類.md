@@ -17,12 +17,12 @@
   - CDN(Content Delivery Network)
   - Cache APIと組み合わせたService Worker
 - マネージドキャッシュはAPI呼び出しなどによって格納されたネットワークレスポンスをいつでも削除できるため、より積極的なキャッシュ戦略を取れる
+  - 例えば、Service Workerは、サーバーで更新が発生したときにCache APIのコンテンツを削除できる
 - `Cache-Control: no-store`ヘッダーを渡すことでマネージドキャッシュにのみキャッシュできる
 ## ヒューリスティックキャッシュ
 - Cache-ControlヘッダーやExpiresヘッダーが指定されていない状況で、特定の情報に基づいて生成されるキャッシュ
 - RFC 7234, Hypertext Transfer Protocol(HTTP/1.1): Cachingで定義されている
 - 明示的に有効期限が与えられておらず、かつHTTPレスポンスのステータスコードが200, 203, 204, 206, 300, 301, 404, 405, 410, 414, 501である場合に、Last-Modifiedヘッダーの値などの情報から有効期限を算出してネットワークレスポンスをキャッシュ
-
 
 
 # 参考
