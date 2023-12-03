@@ -10,3 +10,8 @@
 - 4Gの契約数は2023年第3四半期に600万件増加し、合計52億件となった
 - 4Gの契約数はピークに達しており、加入者が5Gに移行することに伴い、2029年末には約32億まで減少すると予想されている
 - 3Gの契約数は2023年第3四半期に6,100万件減少した
+### 5G device outlook
+- 参考: https://www.ericsson.com/en/reports-and-papers/mobility-report/dataforecasts/5g-device-outlook
+- スマートフォンの出荷台数に占める5Gのシェアは拡大を続けており、2022年の57%から2023年には62%になると予想されている
+### Regional subscriptions outlook
+- 参考: https://www.ericsson.com/en/reports-and-papers/mobility-report/dataforecasts/regional-subscriptions-outlook
