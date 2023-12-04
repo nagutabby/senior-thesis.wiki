@@ -47,9 +47,11 @@
 - 北アメリカ
   - 2029年には5G契約やモバイル契約の92%を占めると予想されている
 ### Mobile network traffic Q3 2023
+- 参考: https://www.ericsson.com/en/reports-and-papers/mobility-report/dataforecasts/mobile-traffic-update
 - 動画コンテンツの視聴が増加したことにより、契約当たりの平均データ量が増加
 - 2023年第2四半期から第3四半期にかけてのモバイルネットワークデータトラフィックは前四半期比で7%増加
 ### Mobile data traffic growth rates
+- 参考: https://www.ericsson.com/en/reports-and-papers/mobility-report/dataforecasts/mobile-data-traffic-growth-rate
 - モバイルデータトラフィックは過去10年間で増加しており、2年ごとに平均2倍以上増加している
 - モバイルネットワークにおけるデータトラフィックの増加を促進する要因
   - オンラインデジタルサービスに対する需要の増加
