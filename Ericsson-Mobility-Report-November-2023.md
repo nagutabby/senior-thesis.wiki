@@ -77,3 +77,6 @@
 - サービスプロバイダーごとに、動画のトラフィックが全てのトラフィックに占める割合を計測したところ、その割合は30%から60%の範囲であり、いずれのサービスプロバイダーにおいても全てのトラフィックに占める割合が最も高かった
 ### Mobile service packaging trends
 - 参考: https://www.ericsson.com/en/reports-and-papers/mobility-report/dataforecasts/service-packaging
+- 5Gのサービスプロバイダーの間では、一部のプランにメディアコンテンツをバンドルするのが一般的
+  - 5Gを導入しているサービスプロバイダーの58%がメディアパッケージをバンドルしたプランを提供している
+- 
