@@ -72,3 +72,6 @@
   - データ量が多いコンテンツの増加
   - 配備されたネットワークの継続的な性能向上によるデータ消費量の増加
 - 世界のスマートフォン1台当たりの月間平均データ消費量は2023年に21GBに、2029年末には56GBに達すると予想されている
+### Analysis of traffic profiles
+- 参考: https://www.ericsson.com/en/reports-and-papers/mobility-report/dataforecasts/analysis-traffic-profiles
+- サービスプロバイダーごとに、動画のトラフィックが全てのトラフィックに占める割合を計測したところ、その割合は30%から60%の範囲であり、いずれのサービスプロバイダーにおいても全てのトラフィックに占める割合が最も高かった
