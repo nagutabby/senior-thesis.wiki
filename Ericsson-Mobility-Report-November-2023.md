@@ -82,3 +82,7 @@
 ### IoT connections outlook
 - 参考: https://www.ericsson.com/en/reports-and-papers/mobility-report/dataforecasts/iot-connections-outlook
 - 世界では128のサービスプロバイダーがNB-Iot(Cat NB1)ネットワークを、60のサービスプロバイダーがCat-M(Cat M1)ネットワークを導入または商用化しており、45のサービスプロバイダーが両方の技術を導入している
+### RedCap outlook
+- 参考: https://www.ericsson.com/en/reports-and-papers/mobility-report/dataforecasts/redcap-outlook
+- LTE端末のCat-4と比較すると、RedCapは同程度のデータレートで遅延が改善され、端末のエネルギー効率とスペクトラム効率も向上
+- RedCapはスマートウォッチなどのウェアラブル端末、IoT機器、ARメガネなどのコスト効率と電力効率を改善
