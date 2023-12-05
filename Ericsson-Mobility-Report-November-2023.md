@@ -100,3 +100,9 @@
 - 世界中で822の4Gネットワークが展開されており、そのうち341がLTF-Advancedにアップグレードされ、68がギガビットに対応している
 - 世界中で約280の5Gネットワークが展開されている
 - 世界の5G人口カバー率は2023年末には45%に達し、2029年には約85%に増加すると予想されている
+### Sustainability and ICT
+- 参考: https://www.ericsson.com/en/reports-and-papers/mobility-report/dataforecasts/ict-sustainability
+- ICTの1契約当たりのカーボンフットプリントは、2007年の125kg CO2eから2020年の70kg CO2eに減少
+### Voice and communications service trends and outlook
+- 参考: https://www.ericsson.com/en/reports-and-papers/mobility-report/dataforecasts/voice-services-outlook
+- VoNRサービスは現在、北アメリカ、アジア太平洋地域で稼働しており、2023年後半にはヨーロッパとインドでも稼働
