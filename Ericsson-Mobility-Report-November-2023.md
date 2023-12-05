@@ -79,4 +79,6 @@
 - 参考: https://www.ericsson.com/en/reports-and-papers/mobility-report/dataforecasts/service-packaging
 - 5Gのサービスプロバイダーの間では、一部のプランにメディアコンテンツをバンドルするのが一般的
   - 5Gを導入しているサービスプロバイダーの58%がメディアパッケージをバンドルしたプランを提供している
-- 
+### IoT connections outlook
+- 参考: https://www.ericsson.com/en/reports-and-papers/mobility-report/dataforecasts/iot-connections-outlook
+- 世界では128のサービスプロバイダーがNB-Iot(Cat NB1)ネットワークを、60のサービスプロバイダーがCat-M(Cat M1)ネットワークを導入または商用化しており、45のサービスプロバイダーが両方の技術を導入している
