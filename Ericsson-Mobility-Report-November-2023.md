@@ -86,3 +86,10 @@
 - 参考: https://www.ericsson.com/en/reports-and-papers/mobility-report/dataforecasts/redcap-outlook
 - LTE端末のCat-4と比較すると、RedCapは同程度のデータレートで遅延が改善され、端末のエネルギー効率とスペクトラム効率も向上
 - RedCapはスマートウォッチなどのウェアラブル端末、IoT機器、ARメガネなどのコスト効率と電力効率を改善
+### Fixed wireless access outlook
+- 参考: https://www.ericsson.com/en/reports-and-papers/mobility-report/dataforecasts/fwa-outlook
+- モバイルサービスプロバイダーの約80%がFWA(Fixed Wireless Access)を提供
+- 5GでFWAサービスを提供しているサービスプロバイダーは121社
+  - 全てのFWAサービスプロバイダーの50%に相当
+- FWAの屋内外のCPE(Customer Premises Equipment)の出荷台数は2023年中に31%増加すると予想されている
+- 5GのFWAのCPEの出荷台数は2023年には86%増加し、全体の40%以上を占めると予想されている
