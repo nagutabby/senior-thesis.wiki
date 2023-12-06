@@ -1,6 +1,6 @@
 # IEEE Citation
 ```tex
-@InProceedings{Andreas2018ProgressiveWebApps,
+@inproceedings{Andreas2018ProgressiveWebApps,
 author={A. Bi{\o}rn-Hansen and others},
 title={Progressive Web Apps for the Unified Development of Mobile Applications},
 booktitle={Web Information Systems and Technologies},
