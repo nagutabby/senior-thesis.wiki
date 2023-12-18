@@ -1,4 +1,4 @@
-# IEEE Citation
+# Citation
 ```tex
 
 @inproceedings{10.1145/3062341.3062363,
