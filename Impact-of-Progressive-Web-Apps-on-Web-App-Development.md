@@ -1,4 +1,4 @@
-# IEEE Citation
+# Citation
 ```tex
 @article{Tandel2018ProgressiveWebApps,
 author = {S. S. Tandel and A. Jamadar},
