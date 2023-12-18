@@ -1,4 +1,4 @@
-# IEEE Citation
+# Citation
 ```tex
 @inproceedings{Taheri2018OpenCV.js,
 author = {S. Taheri and others},
