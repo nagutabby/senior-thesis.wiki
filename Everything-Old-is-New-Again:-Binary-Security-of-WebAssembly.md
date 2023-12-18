@@ -1,4 +1,4 @@
-# IEEE Citation
+# Citation
 ```tex
 @inproceedings{Lehmann2020WasmBinarySecurity,
   title = {Everything Old is New Again: Binary Security of WebAssembly},
