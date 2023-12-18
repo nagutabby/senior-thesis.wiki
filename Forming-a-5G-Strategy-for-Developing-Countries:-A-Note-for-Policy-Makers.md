@@ -1,4 +1,4 @@
-# IEEE Citation
+# Citation
 ```tex
 @article{FORGE2020101975,
 title = {Forming a 5G strategy for developing countries: A note for policy makers},
