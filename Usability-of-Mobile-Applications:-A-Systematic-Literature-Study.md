@@ -1,7 +1,7 @@
 # Citation
 ```tex
 @ARTICLE{9042272,
-  author={Weichbroth, Paweł},
+  author={P. Weichbroth},
   journal={IEEE Access}, 
   title={Usability of Mobile Applications: A Systematic Literature Study}, 
   year={2020},
