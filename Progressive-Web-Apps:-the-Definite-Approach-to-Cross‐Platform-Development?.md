@@ -1,4 +1,4 @@
-# IEEE Citation
+# Citation
 ```tex
 @inproceedings{Majchrzak2018ProgressiveWebApps,
   author = {T. A. Majchrzak and others},
