@@ -1,4 +1,4 @@
-# IEEE Citation
+# Citation
 ```tex
 @inproceedings{Jangda2019WasmPerformance,
 author = {A. Jangda and others},
