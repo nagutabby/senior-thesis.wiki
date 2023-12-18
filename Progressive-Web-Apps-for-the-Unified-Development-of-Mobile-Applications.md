@@ -1,4 +1,4 @@
-# IEEE Citation
+# Citation
 ```tex
 @inproceedings{Andreas2018ProgressiveWebApps,
 author={A. Bi{\o}rn-Hansen and others},
